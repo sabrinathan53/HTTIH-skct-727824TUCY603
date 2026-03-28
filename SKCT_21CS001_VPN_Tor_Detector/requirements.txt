@@ -1,0 +1,9 @@
+# requirements.txt
+# Project : SKCT_727824TUCY603_VPN_Tor_Detector
+# Student : Sabari | Roll No: 727824TUCY603
+
+requests>=2.28.0
+scapy>=2.5.0
+ipaddress>=1.0.23
+jupyter>=1.0.0
+notebook>=6.5.0

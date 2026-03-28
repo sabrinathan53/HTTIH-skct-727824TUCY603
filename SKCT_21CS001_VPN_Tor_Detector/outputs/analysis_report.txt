@@ -1,0 +1,116 @@
+============================================================
+VPN & Tor Traffic Detector — Analysis Report
+Student   : Sabari
+Roll No   : 727824TUCY603
+Generated : 2026-03-28 10:18:02
+============================================================
+
+Entry 1:
+  IP        : 8.8.8.8
+  Port      : 80
+  Verdict   : CLEAN
+  Confidence: Low
+  Tor       : False
+  VPN       : False
+  → No VPN or Tor indicators found.
+
+Entry 2:
+  IP        : 142.250.1.1
+  Port      : 443
+  Verdict   : VPN DETECTED (Port)
+  Confidence: Medium
+  Tor       : False
+  VPN       : False
+  → Port 443 → SSL VPN / OpenVPN over HTTPS
+
+Entry 3:
+  IP        : 172.217.0.1
+  Port      : 80
+  Verdict   : CLEAN
+  Confidence: Low
+  Tor       : False
+  VPN       : False
+  → No VPN or Tor indicators found.
+
+Entry 4:
+  IP        : 185.220.101.163
+  Port      : 443
+  Verdict   : TOR DETECTED
+  Confidence: High
+  Tor       : True
+  VPN       : True
+  → IP 185.220.101.163 is a known Tor exit node.
+  → IP matches VPN prefix: 185.220.
+  → Port 443 → SSL VPN / OpenVPN over HTTPS
+
+Entry 5:
+  IP        : 23.129.64.142
+  Port      : 443
+  Verdict   : TOR DETECTED
+  Confidence: High
+  Tor       : True
+  VPN       : False
+  → IP 23.129.64.142 is a known Tor exit node.
+  → Port 443 → SSL VPN / OpenVPN over HTTPS
+
+Entry 6:
+  IP        : 38.135.25.143
+  Port      : 443
+  Verdict   : TOR DETECTED
+  Confidence: High
+  Tor       : True
+  VPN       : False
+  → IP 38.135.25.143 is a known Tor exit node.
+  → Port 443 → SSL VPN / OpenVPN over HTTPS
+
+Entry 7:
+  IP        : 185.220.101.50
+  Port      : 1194
+  Verdict   : TOR DETECTED
+  Confidence: High
+  Tor       : True
+  VPN       : True
+  → IP 185.220.101.50 is a known Tor exit node.
+  → IP matches VPN prefix: 185.220.
+  → Port 1194 → OpenVPN (UDP/TCP)
+
+Entry 8:
+  IP        : 146.70.100.10
+  Port      : 1723
+  Verdict   : VPN DETECTED
+  Confidence: Medium
+  Tor       : False
+  VPN       : True
+  → IP matches VPN prefix: 146.70.
+  → Port 1723 → PPTP VPN
+
+Entry 9:
+  IP        : 104.223.50.20
+  Port      : 500
+  Verdict   : VPN DETECTED
+  Confidence: Medium
+  Tor       : False
+  VPN       : True
+  → IP matches VPN prefix: 104.223.
+  → Port 500 → IPSec/IKE VPN
+
+Entry 10:
+  IP        : 45.83.10.5
+  Port      : 4500
+  Verdict   : VPN DETECTED
+  Confidence: Medium
+  Tor       : False
+  VPN       : True
+  → IP matches VPN prefix: 45.83.
+  → Port 4500 → IPSec NAT-T VPN
+
+Entry 11:
+  IP        : 198.54.130.10
+  Port      : 1194
+  Verdict   : VPN DETECTED
+  Confidence: Medium
+  Tor       : False
+  VPN       : True
+  → IP matches VPN prefix: 198.54.
+  → Port 1194 → OpenVPN (UDP/TCP)
+

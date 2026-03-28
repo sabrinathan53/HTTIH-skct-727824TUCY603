@@ -1,0 +1,9 @@
+# Known VPN IP prefixes
+185.220.  # Mullvad VPN
+146.70.   # NordVPN
+104.223.  # ExpressVPN
+45.83.    # ProtonVPN
+194.165.  # Hide.me VPN
+37.19.    # PureVPN
+198.54.   # Surfshark
+10.8.     # OpenVPN internal

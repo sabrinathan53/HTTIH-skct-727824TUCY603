@@ -1,0 +1,77 @@
+project_name: SKCT_727824TUCY603_VPN_Tor_Detector
+student_name: Sabari
+roll_number: "727824TUCY603"
+date: "2026-03-28"
+description: >
+  VPN & Tor Traffic Detector pipeline — detects anonymized traffic
+  using Tor exit node lists, VPN IP prefix matching, and port signatures.
+
+pipeline:
+  name: vpn_tor_detector_pipeline
+  version: "1.0"
+
+  stages:
+
+    - stage: 1
+      name: setup_lab
+      script: setup_lab.py
+      description: >
+        Installs dependencies, creates project directories,
+        downloads Tor exit node list, writes VPN range file,
+        and generates setup log.
+      outputs:
+        - tor_exit_nodes.txt
+        - data/vpn_ranges.txt
+        - logs/setup_log.txt
+        - outputs/
+        - data/
+        - screenshots/
+
+    - stage: 2
+      name: run_tool
+      script: run_tool.py
+      description: >
+        Runs VPN & Tor detection across 3 test cases:
+        clean traffic, Tor exit nodes, and VPN provider IPs.
+        Saves per-test JSON results and a combined results file.
+      depends_on: setup_lab
+      outputs:
+        - outputs/results_test1.json
+        - outputs/results_test2.json
+        - outputs/results_test3.json
+        - outputs/results_combined.json
+
+    - stage: 3
+      name: analyze_results
+      script: analyze_results.py
+      description: >
+        Reads combined results, prints summary table and statistics,
+        breaks down results by test case, and saves CSV + text reports.
+      depends_on: run_tool
+      outputs:
+        - outputs/analysis_report_727824TUCY603.csv
+        - outputs/analysis_report.txt
+
+  test_cases:
+    - id: TC1
+      name: Normal Traffic
+      input: "8.8.8.8:80, 142.250.1.1:443, 172.217.0.1:80"
+      expected_verdict: CLEAN
+
+    - id: TC2
+      name: Tor Exit Node Traffic
+      input: "Known Tor exit node IPs on port 443"
+      expected_verdict: TOR DETECTED
+
+    - id: TC3
+      name: VPN Provider Traffic
+      input: "Mullvad/NordVPN/ExpressVPN IPs on VPN ports"
+      expected_verdict: VPN DETECTED
+
+  environment:
+    python_version: "3.8+"
+    os: "Kali Linux / Ubuntu / Windows"
+    dependencies:
+      - requests
+      - scapy
+      - ipaddress

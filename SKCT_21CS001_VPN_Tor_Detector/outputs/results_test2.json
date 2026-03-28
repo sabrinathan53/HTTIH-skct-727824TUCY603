@@ -1,0 +1,57 @@
+[
+    {
+        "roll_number": "727824TUCY603",
+        "timestamp": "2026-03-28 10:15:03",
+        "ip": "185.220.101.163",
+        "port": 443,
+        "ip_class": "Public",
+        "is_tor": true,
+        "is_vpn": true,
+        "vpn_prefix": "185.220.",
+        "port_type": "VPN",
+        "port_service": "SSL VPN / OpenVPN over HTTPS",
+        "verdict": "TOR DETECTED",
+        "confidence": "High",
+        "details": [
+            "IP 185.220.101.163 is a known Tor exit node.",
+            "IP matches VPN prefix: 185.220.",
+            "Port 443 \u2192 SSL VPN / OpenVPN over HTTPS"
+        ]
+    },
+    {
+        "roll_number": "727824TUCY603",
+        "timestamp": "2026-03-28 10:15:03",
+        "ip": "23.129.64.142",
+        "port": 443,
+        "ip_class": "Public",
+        "is_tor": true,
+        "is_vpn": false,
+        "vpn_prefix": null,
+        "port_type": "VPN",
+        "port_service": "SSL VPN / OpenVPN over HTTPS",
+        "verdict": "TOR DETECTED",
+        "confidence": "High",
+        "details": [
+            "IP 23.129.64.142 is a known Tor exit node.",
+            "Port 443 \u2192 SSL VPN / OpenVPN over HTTPS"
+        ]
+    },
+    {
+        "roll_number": "727824TUCY603",
+        "timestamp": "2026-03-28 10:15:03",
+        "ip": "38.135.25.143",
+        "port": 443,
+        "ip_class": "Public",
+        "is_tor": true,
+        "is_vpn": false,
+        "vpn_prefix": null,
+        "port_type": "VPN",
+        "port_service": "SSL VPN / OpenVPN over HTTPS",
+        "verdict": "TOR DETECTED",
+        "confidence": "High",
+        "details": [
+            "IP 38.135.25.143 is a known Tor exit node.",
+            "Port 443 \u2192 SSL VPN / OpenVPN over HTTPS"
+        ]
+    }
+]

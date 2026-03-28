@@ -1,0 +1,93 @@
+[
+    {
+        "roll_number": "727824TUCY603",
+        "timestamp": "2026-03-28 10:15:03",
+        "ip": "185.220.101.50",
+        "port": 1194,
+        "ip_class": "Public",
+        "is_tor": true,
+        "is_vpn": true,
+        "vpn_prefix": "185.220.",
+        "port_type": "VPN",
+        "port_service": "OpenVPN (UDP/TCP)",
+        "verdict": "TOR DETECTED",
+        "confidence": "High",
+        "details": [
+            "IP 185.220.101.50 is a known Tor exit node.",
+            "IP matches VPN prefix: 185.220.",
+            "Port 1194 \u2192 OpenVPN (UDP/TCP)"
+        ]
+    },
+    {
+        "roll_number": "727824TUCY603",
+        "timestamp": "2026-03-28 10:15:03",
+        "ip": "146.70.100.10",
+        "port": 1723,
+        "ip_class": "Public",
+        "is_tor": false,
+        "is_vpn": true,
+        "vpn_prefix": "146.70.",
+        "port_type": "VPN",
+        "port_service": "PPTP VPN",
+        "verdict": "VPN DETECTED",
+        "confidence": "Medium",
+        "details": [
+            "IP matches VPN prefix: 146.70.",
+            "Port 1723 \u2192 PPTP VPN"
+        ]
+    },
+    {
+        "roll_number": "727824TUCY603",
+        "timestamp": "2026-03-28 10:15:03",
+        "ip": "104.223.50.20",
+        "port": 500,
+        "ip_class": "Public",
+        "is_tor": false,
+        "is_vpn": true,
+        "vpn_prefix": "104.223.",
+        "port_type": "VPN",
+        "port_service": "IPSec/IKE VPN",
+        "verdict": "VPN DETECTED",
+        "confidence": "Medium",
+        "details": [
+            "IP matches VPN prefix: 104.223.",
+            "Port 500 \u2192 IPSec/IKE VPN"
+        ]
+    },
+    {
+        "roll_number": "727824TUCY603",
+        "timestamp": "2026-03-28 10:15:03",
+        "ip": "45.83.10.5",
+        "port": 4500,
+        "ip_class": "Public",
+        "is_tor": false,
+        "is_vpn": true,
+        "vpn_prefix": "45.83.",
+        "port_type": "VPN",
+        "port_service": "IPSec NAT-T VPN",
+        "verdict": "VPN DETECTED",
+        "confidence": "Medium",
+        "details": [
+            "IP matches VPN prefix: 45.83.",
+            "Port 4500 \u2192 IPSec NAT-T VPN"
+        ]
+    },
+    {
+        "roll_number": "727824TUCY603",
+        "timestamp": "2026-03-28 10:15:03",
+        "ip": "198.54.130.10",
+        "port": 1194,
+        "ip_class": "Public",
+        "is_tor": false,
+        "is_vpn": true,
+        "vpn_prefix": "198.54.",
+        "port_type": "VPN",
+        "port_service": "OpenVPN (UDP/TCP)",
+        "verdict": "VPN DETECTED",
+        "confidence": "Medium",
+        "details": [
+            "IP matches VPN prefix: 198.54.",
+            "Port 1194 \u2192 OpenVPN (UDP/TCP)"
+        ]
+    }
+]

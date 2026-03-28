@@ -1,0 +1,53 @@
+[
+    {
+        "roll_number": "727824TUCY603",
+        "timestamp": "2026-03-28 10:15:03",
+        "ip": "8.8.8.8",
+        "port": 80,
+        "ip_class": "Public",
+        "is_tor": false,
+        "is_vpn": false,
+        "vpn_prefix": null,
+        "port_type": null,
+        "port_service": null,
+        "verdict": "CLEAN",
+        "confidence": "Low",
+        "details": [
+            "No VPN or Tor indicators found."
+        ]
+    },
+    {
+        "roll_number": "727824TUCY603",
+        "timestamp": "2026-03-28 10:15:03",
+        "ip": "142.250.1.1",
+        "port": 443,
+        "ip_class": "Public",
+        "is_tor": false,
+        "is_vpn": false,
+        "vpn_prefix": null,
+        "port_type": "VPN",
+        "port_service": "SSL VPN / OpenVPN over HTTPS",
+        "verdict": "VPN DETECTED (Port)",
+        "confidence": "Medium",
+        "details": [
+            "Port 443 \u2192 SSL VPN / OpenVPN over HTTPS"
+        ]
+    },
+    {
+        "roll_number": "727824TUCY603",
+        "timestamp": "2026-03-28 10:15:03",
+        "ip": "172.217.0.1",
+        "port": 80,
+        "ip_class": "Public",
+        "is_tor": false,
+        "is_vpn": false,
+        "vpn_prefix": null,
+        "port_type": null,
+        "port_service": null,
+        "verdict": "CLEAN",
+        "confidence": "Low",
+        "details": [
+            "No VPN or Tor indicators found."
+        ]
+    }
+]
